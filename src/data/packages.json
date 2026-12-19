@@ -1,0 +1,371 @@
+[
+  {
+    "id": "kashmir-valley-explorer",
+    "title": "Kashmir Valley Explorer",
+    "slug": "kashmir-valley-explorer",
+    "summary": "Srinagar (2N) → Gulmarg (1N) → Pahalgam (2N) — Classic family circuit with Dal Lake houseboat.",
+    "description": "Designed for families and first-time visitors, this balanced 6-day circuit covers Srinagar's Mughal Gardens and Dal Lake houseboats, the snow meadows of Gulmarg, and the pine valleys of Pahalgam without rushed mountain drives.",
+    "category": "family",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPriceInr": 18999,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 12,
+    "startLocation": "Srinagar Airport (SXR)",
+    "bestSeason": "March to November & Winter Snow",
+    "coverImageUrl": "/images/destinations/srinagar.jpg",
+    "galleryImages": [
+      "/images/destinations/srinagar.jpg",
+      "/images/destinations/gulmarg.jpg",
+      "/images/destinations/pahalgam.jpg"
+    ],
+    "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
+    "inclusions": [
+      "5 nights accommodation (1N Deluxe Houseboat + 4N 3-star/4-star Hotels)",
+      "Daily breakfast and dinner (MAP meal plan)",
+      "Private AC Sedan / Innova Crysta for all transfers & sightseeing",
+      "1-hour Shikara ride on Dal Lake",
+      "All tolls, parking, and driver allowances"
+    ],
+    "exclusions": [
+      "Flights or train tickets to Srinagar",
+      "Gulmarg Gondola Phase 1 & 2 tickets (booking assistance provided)",
+      "Local union cabs for Pahalgam ABC valleys (Aru, Betaab, Chandanwari)",
+      "Lunch, pony rides, and personal expenses",
+      "5% GST"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrive Srinagar — Dal Lake Houseboat & Mughal Gardens",
+        "description": "Meet our local coordinator at Srinagar Airport (SXR) and transfer to your verified houseboat on Dal/Nigeen Lake. Afternoon visit to Nishat Bagh, Shalimar Bagh, and sunset Shikara cruise.",
+        "overnightLocation": "Srinagar Houseboat",
+        "meals": ["Dinner"]
+      },
+      {
+        "dayNumber": 2,
+        "title": "Srinagar to Gulmarg — Gondola & Snow Meadows",
+        "description": "Scenic 2-hour drive past Tangmarg pine forests to Gulmarg (2,650m). Ride the Gulmarg Gondola Phase 1 & 2 to Apharwat slopes. Evening walk around the meadow.",
+        "overnightLocation": "Gulmarg Hotel",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 3,
+        "title": "Gulmarg to Pahalgam — Saffron Fields & Lidder River",
+        "description": "Drive via Pampore saffron fields, Awantipora 9th-century temple ruins, and cricket-bat workshops to Pahalgam, nestled beside the Lidder River.",
+        "overnightLocation": "Pahalgam Resort",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 4,
+        "title": "Pahalgam — Betaab Valley, Aru & Baisaran",
+        "description": "Explore Aru Valley and Betaab Valley by local union cab, plus an optional pony trail to Baisaran (Mini Switzerland).",
+        "overnightLocation": "Pahalgam Resort",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 5,
+        "title": "Pahalgam to Srinagar — Old City & Craft Bazaars",
+        "description": "Morning drive back to Srinagar. Visit Shankaracharya Temple overlooking the valley and shop for authentic Pashmina, saffron, and walnut crafts.",
+        "overnightLocation": "Srinagar Hotel",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 6,
+        "title": "Srinagar Departure",
+        "description": "Leisurely breakfast and smooth drop at Srinagar Airport (SXR) for your onward flight.",
+        "overnightLocation": "Departure",
+        "meals": ["Breakfast"]
+      }
+    ],
+    "isFeatured": true,
+    "status": "published"
+  },
+  {
+    "id": "vaishno-devi-patnitop",
+    "title": "Vaishno Devi Tour Package with Patnitop",
+    "slug": "vaishno-devi-patnitop",
+    "summary": "Jammu → Katra (2N) → Patnitop (2N) → Jammu (1N) — Sacred darshan & pine forest retreat.",
+    "description": "Combine a peaceful Mata Vaishno Devi darshan from Katra with pine-forest leisure in Patnitop (including Skyview Ropeway) and Jammu heritage sightseeing.",
+    "category": "pilgrimage",
+    "durationDays": 6,
+    "durationNights": 5,
+    "startingPriceInr": 9650,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 15,
+    "startLocation": "Jammu (JAT) / Katra",
+    "bestSeason": "Year-round",
+    "coverImageUrl": "/images/destinations/katra.jpg",
+    "galleryImages": [
+      "/images/destinations/katra.jpg",
+      "/images/destinations/patnitop.jpg"
+    ],
+    "destinationIds": ["katra-vaishno-devi", "patnitop"],
+    "inclusions": [
+      "5 nights stay (2N Katra + 2N Patnitop + 1N Jammu)",
+      "Daily breakfast and dinner",
+      "Private cab for Jammu–Katra–Patnitop–Jammu transfers",
+      "Skyview Patnitop Ropeway tickets (both ways)",
+      "RFID Yatra slip registration assistance"
+    ],
+    "exclusions": [
+      "Train or flight fares to Jammu",
+      "Vaishno Devi helicopter, pony, or palki charges",
+      "Lunch and monument entry fees",
+      "5% GST"
+    ],
+    "itinerary": [
+      {
+        "dayNumber": 1,
+        "title": "Arrive Jammu — Transfer to Katra",
+        "description": "Pickup from Jammu Station/Airport, drive 1.5 hrs to Katra, check in to hotel, and complete RFID Yatra slip registration.",
+        "overnightLocation": "Katra Hotel",
+        "meals": ["Dinner"]
+      },
+      {
+        "dayNumber": 2,
+        "title": "Mata Vaishno Devi Bhawan Darshan",
+        "description": "Early morning yatra from Banganga (14 km trek or helicopter at own cost) via Ardh Kwari to the sacred cave shrine and Bhairon Nath temple.",
+        "overnightLocation": "Katra Hotel",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 3,
+        "title": "Katra to Patnitop via Nashri Tunnel",
+        "description": "Drive through Dr. Syama Prasad Mookerjee Tunnel to Patnitop, visiting the 600-year-old Nag Mandir at Mantalai en route.",
+        "overnightLocation": "Patnitop Resort",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 4,
+        "title": "Patnitop — Skyview Ropeway & Sanasar Meadow",
+        "description": "Board the CEN-certified Skyview Patnitop Ropeway over Chenab valley and enjoy pine meadows at Sanasar.",
+        "overnightLocation": "Patnitop Resort",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 5,
+        "title": "Patnitop to Jammu Heritage Sightseeing",
+        "description": "Drive to Jammu and visit Bawe Wali Mata at Bahu Fort, Bagh-e-Bahu terraced gardens, and Raghunath Temple.",
+        "overnightLocation": "Jammu Hotel",
+        "meals": ["Breakfast", "Dinner"]
+      },
+      {
+        "dayNumber": 6,
+        "title": "Jammu Departure",
+        "description": "Breakfast and drop to Jammu Railway Station or Airport.",
+        "overnightLocation": "Departure",
+        "meals": ["Breakfast"]
+      }
+    ],
+    "isFeatured": true,
+    "status": "published"
+  },
+  {
+    "id": "dal-lake-gulmarg-honeymoon",
+    "title": "Dal Lake & Gulmarg Honeymoon Retreat",
+    "slug": "dal-lake-gulmarg-honeymoon",
+    "summary": "Srinagar (2N) → Gulmarg (1N) → Pahalgam (1N) — Nigeen luxury houseboat & romantic valleys.",
+    "description": "An intimate 5-day Kashmir honeymoon featuring a cedar houseboat on tranquil Nigeen Lake, flower-bed decor, candlelight dinner, private Shikara sunset cruise, and snow slopes in Gulmarg.",
+    "category": "honeymoon",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPriceInr": 24999,
+    "priceBasis": "per person for couples (excl. GST)",
+    "maxGroupSize": 2,
+    "startLocation": "Srinagar Airport (SXR)",
+    "bestSeason": "Year-round",
+    "coverImageUrl": "/images/destinations/pahalgam.jpg",
+    "galleryImages": [
+      "/images/destinations/pahalgam.jpg",
+      "/images/destinations/srinagar.jpg",
+      "/images/destinations/gulmarg.jpg"
+    ],
+    "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
+    "inclusions": [
+      "4 nights boutique stays (1N Luxury Nigeen Houseboat + 3N Valley Resorts)",
+      "Honeymoon inclusions: flower bed decor, celebration cake & candlelight dinner",
+      "1-hour private sunset Shikara ride",
+      "Daily breakfast and dinner",
+      "Private AC vehicle throughout"
+    ],
+    "exclusions": [
+      "Airfare to Srinagar",
+      "Gulmarg Gondola tickets & snow activities",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": true,
+    "status": "published"
+  },
+  {
+    "id": "grand-jammu-kashmir-circuit",
+    "title": "Grand Jammu, Vaishno Devi & Kashmir Circuit",
+    "slug": "grand-jammu-kashmir-circuit",
+    "summary": "Jammu → Katra (2N) → Patnitop (1N) → Pahalgam (1N) → Gulmarg (1N) → Srinagar (2N).",
+    "description": "One seamless north-bound journey starting with Mata Vaishno Devi blessings in Jammu and culminating across Pahalgam, Gulmarg, Sonamarg, and Dal Lake in Kashmir with zero backtracking.",
+    "category": "combined",
+    "durationDays": 8,
+    "durationNights": 7,
+    "startingPriceInr": 27999,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 12,
+    "startLocation": "Jammu (JAT) · Drop Srinagar (SXR)",
+    "bestSeason": "March to November",
+    "coverImageUrl": "/images/destinations/sonamarg.jpg",
+    "galleryImages": [
+      "/images/destinations/sonamarg.jpg",
+      "/images/destinations/katra.jpg",
+      "/images/destinations/srinagar.jpg"
+    ],
+    "destinationIds": ["katra-vaishno-devi", "patnitop", "pahalgam", "gulmarg", "srinagar"],
+    "inclusions": [
+      "7 nights accommodation across Katra, Patnitop, Pahalgam, Gulmarg & Srinagar",
+      "1 night in a verified Dal Lake Houseboat",
+      "Daily breakfast and dinner",
+      "Private SUV / Sedan for the full Jammu-to-Srinagar route",
+      "Dal Lake Shikara ride"
+    ],
+    "exclusions": [
+      "Flights / Trains",
+      "Vaishno Devi helicopter & Gulmarg Gondola tickets",
+      "Union cabs at Pahalgam / Sonamarg",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": true,
+    "status": "published"
+  },
+  {
+    "id": "vaishno-devi-helicopter-express",
+    "title": "Mata Vaishno Devi Helicopter Express",
+    "slug": "vaishno-devi-helicopter-express",
+    "summary": "Jammu → Katra (2N) → Sanjichhat Helicopter → Bhawan — Senior-friendly 3-day yatra.",
+    "description": "Ideal for senior citizens and families short on time—fly Katra to Sanjichhat helipad and complete darshan comfortably with dedicated Katra ground coordination.",
+    "category": "pilgrimage",
+    "durationDays": 3,
+    "durationNights": 2,
+    "startingPriceInr": 13250,
+    "priceBasis": "per person (min 2 pax, excl. GST)",
+    "maxGroupSize": 8,
+    "startLocation": "Jammu / Katra",
+    "bestSeason": "Year-round",
+    "coverImageUrl": "/images/destinations/katra.jpg",
+    "galleryImages": ["/images/destinations/katra.jpg", "/images/destinations/shiv-khori.jpg"],
+    "destinationIds": ["katra-vaishno-devi", "shiv-khori"],
+    "inclusions": [
+      "2 nights hotel stay in Katra near helipad shuttle point",
+      "Return Katra ↔ Sanjichhat helicopter ticket booking assistance",
+      "Private Jammu–Katra–Jammu transfers",
+      "Daily breakfast and dinner"
+    ],
+    "exclusions": [
+      "Battery car / palki from Sanjichhat to Bhawan",
+      "Rail or airfare to Jammu",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": false,
+    "status": "published"
+  },
+  {
+    "id": "gulmarg-winter-snow-ski",
+    "title": "Gulmarg Winter Snow & Ski Escape",
+    "slug": "gulmarg-winter-snow-ski",
+    "summary": "Srinagar (1N) → Gulmarg Heated Resort (2N) → Dal Houseboat (1N) — Powder snow adventure.",
+    "description": "Built for winter travellers chasing fresh powder snow—spend two full nights right on Gulmarg slopes with heated rooms and 4x4 winter-chain transfers from Tangmarg.",
+    "category": "adventure",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPriceInr": 22499,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 10,
+    "startLocation": "Srinagar Airport (SXR)",
+    "bestSeason": "December to March",
+    "coverImageUrl": "/images/destinations/gulmarg.jpg",
+    "galleryImages": ["/images/destinations/gulmarg.jpg", "/images/destinations/srinagar.jpg"],
+    "destinationIds": ["gulmarg", "srinagar"],
+    "inclusions": [
+      "4 nights heated stays (2N Gulmarg resort + 1N Srinagar + 1N Heated Houseboat)",
+      "4x4 snow-chain transfer between Tangmarg and Gulmarg",
+      "Daily breakfast and dinner",
+      "1-hour Dal Lake Shikara ride"
+    ],
+    "exclusions": [
+      "Gondola tickets & ski instructor/equipment rentals",
+      "Airfare to Srinagar",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": false,
+    "status": "published"
+  },
+  {
+    "id": "signature-luxury-kashmir",
+    "title": "Signature Luxury Kashmir & Cedar Houseboats",
+    "slug": "signature-luxury-kashmir",
+    "summary": "Srinagar (2N) → Gulmarg (2N) → Pahalgam (2N) — 5-star alpine resorts & private experiences.",
+    "description": "An unhurried luxury journey pairing heritage Nigeen Lake suites, five-star mountain chalets in Gulmarg and Pahalgam, private Wazwan dining, and chauffeur-driven Innova Crysta.",
+    "category": "luxury",
+    "durationDays": 7,
+    "durationNights": 6,
+    "startingPriceInr": 54999,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 6,
+    "startLocation": "Srinagar Airport (SXR)",
+    "bestSeason": "Year-round",
+    "coverImageUrl": "/images/destinations/srinagar.jpg",
+    "galleryImages": ["/images/destinations/srinagar.jpg", "/images/destinations/pahalgam.jpg"],
+    "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
+    "inclusions": [
+      "6 nights in 5-star heritage resorts and signature Nigeen Lake suite",
+      "Chauffeur-driven Innova Crysta for entire tour",
+      "Private sunrise floating-market Shikara tour",
+      "Curated Kashmiri Wazwan dining evening"
+    ],
+    "exclusions": [
+      "Business/Economy airfare",
+      "Gondola tickets & private photography",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": false,
+    "status": "published"
+  },
+  {
+    "id": "offbeat-doodhpathri-yusmarg",
+    "title": "Offbeat Kashmir: Doodhpathri, Yusmarg & Sonamarg",
+    "slug": "offbeat-doodhpathri-yusmarg",
+    "summary": "Srinagar (3N) → Dal Houseboat (1N) with day circuits to Doodhpathri, Yusmarg & Sonamarg.",
+    "description": "Escape the tourist rush and discover Kashmir's untouched alpine meadows—Doodhpathri (Valley of Milk), Yusmarg pine sanctuaries, and Thajiwas Glacier in Sonamarg.",
+    "category": "budget",
+    "durationDays": 5,
+    "durationNights": 4,
+    "startingPriceInr": 14999,
+    "priceBasis": "per person on twin-sharing basis (excl. GST)",
+    "maxGroupSize": 12,
+    "startLocation": "Srinagar Airport (SXR)",
+    "bestSeason": "April to October",
+    "coverImageUrl": "/images/destinations/doodhpathri.jpg",
+    "galleryImages": [
+      "/images/destinations/doodhpathri.jpg",
+      "/images/destinations/yusmarg.jpg",
+      "/images/destinations/sonamarg.jpg"
+    ],
+    "destinationIds": ["doodhpathri", "yusmarg", "sonamarg"],
+    "inclusions": [
+      "4 nights accommodation (3N Srinagar + 1N Dal Houseboat)",
+      "Day excursions to Doodhpathri, Yusmarg & Sonamarg",
+      "Daily breakfast and dinner",
+      "Private cab transfers"
+    ],
+    "exclusions": [
+      "Pony rides & Sonamarg Zero Point union cab",
+      "Airfare",
+      "5% GST"
+    ],
+    "itinerary": [],
+    "isFeatured": false,
+    "status": "published"
+  }
+]

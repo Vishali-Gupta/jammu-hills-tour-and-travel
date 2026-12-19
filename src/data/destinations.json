@@ -1,0 +1,162 @@
+[
+  {
+    "id": "srinagar",
+    "regionId": "kashmir-valley",
+    "name": "Srinagar",
+    "slug": "srinagar",
+    "shortDescription": "Dal Lake houseboats, Shikara sunsets, and Mughal gardens.",
+    "description": "The summer capital of Jammu & Kashmir blends centuries-old Mughal gardens, cedar-crafted houseboats on Dal and Nigeen Lakes, and bustling walnut-wood and Pashmina craft bazaars.",
+    "heroImageUrl": "/images/destinations/srinagar.jpg",
+    "bestSeason": "March to November (Tulips in April)",
+    "highlights": [
+      "Dal Lake & Nigeen Houseboats",
+      "Nishat & Shalimar Mughal Gardens",
+      "Shankaracharya Temple Hilltop",
+      "Old City & Craft Bazaars"
+    ]
+  },
+  {
+    "id": "gulmarg",
+    "regionId": "kashmir-valley",
+    "name": "Gulmarg",
+    "slug": "gulmarg",
+    "shortDescription": "Asia's iconic Gondola cable car and winter skiing paradise.",
+    "description": "Set in a cup-shaped Himalayan valley at 2,650 metres, Gulmarg transforms from wildflower meadows in summer to India's premier powder-snow skiing and Gondola destination in winter.",
+    "heroImageUrl": "/images/destinations/gulmarg.jpg",
+    "bestSeason": "Dec–Mar (Snow) · May–Sep (Meadows)",
+    "highlights": [
+      "Gulmarg Gondola Phase 1 & 2",
+      "Apharwat Peak Snow Point",
+      "Strawberry Valley",
+      "Skiing & Snowboarding"
+    ]
+  },
+  {
+    "id": "pahalgam",
+    "regionId": "kashmir-valley",
+    "name": "Pahalgam",
+    "slug": "pahalgam",
+    "shortDescription": "Valley of Shepherds along the crystal-clear Lidder River.",
+    "description": "Surrounded by towering pine forests and glacial streams, Pahalgam offers gentle river walks, Betaab Valley, Aru meadows, and pony trails to Baisaran.",
+    "heroImageUrl": "/images/destinations/pahalgam.jpg",
+    "bestSeason": "April to November",
+    "highlights": [
+      "Betaab & Aru Valleys",
+      "Baisaran Mini Switzerland",
+      "Lidder River Rafting",
+      "Chandanwari Snow Point"
+    ]
+  },
+  {
+    "id": "sonamarg",
+    "regionId": "kashmir-valley",
+    "name": "Sonamarg",
+    "slug": "sonamarg",
+    "shortDescription": "Golden meadows leading to Thajiwas Glacier and Zoji La.",
+    "description": "Known as the Meadow of Gold, Sonamarg sits beside the Sindh River and serves as the gateway to Thajiwas Glacier and high-altitude Ladakh passes.",
+    "heroImageUrl": "/images/destinations/sonamarg.jpg",
+    "bestSeason": "May to October",
+    "highlights": [
+      "Thajiwas Glacier Trail",
+      "Sindh River Banks",
+      "Zero Point Excursion",
+      "Baltal Valley Views"
+    ]
+  },
+  {
+    "id": "doodhpathri",
+    "regionId": "kashmir-valley",
+    "name": "Doodhpathri",
+    "slug": "doodhpathri",
+    "shortDescription": "Untouched alpine pastures and rushing Shaliganga streams.",
+    "description": "A tranquil offbeat meadow 42 km from Srinagar where pine slopes open into vast green carpets and milky-white glacial streams.",
+    "heroImageUrl": "/images/destinations/doodhpathri.jpg",
+    "bestSeason": "April to October",
+    "highlights": [
+      "Tangnar Pine Glades",
+      "Shaliganga River",
+      "Mujpathri Village",
+      "Crowd-Free Picnics"
+    ]
+  },
+  {
+    "id": "yusmarg",
+    "regionId": "kashmir-valley",
+    "name": "Yusmarg",
+    "slug": "yusmarg",
+    "shortDescription": "Quiet pine sanctuary and Doodhganga forest trails.",
+    "description": "Known as the Meadow of Jesus, Yusmarg is an uncrowded highland meadow ideal for nature lovers, short treks to Nilnag Lake, and peaceful photography.",
+    "heroImageUrl": "/images/destinations/yusmarg.jpg",
+    "bestSeason": "May to October",
+    "highlights": [
+      "Nilnag Forest Lake",
+      "Doodhganga Stream",
+      "Charar-e-Sharif En Route",
+      "Meadow Horse Riding"
+    ]
+  },
+  {
+    "id": "katra-vaishno-devi",
+    "regionId": "jammu-region",
+    "name": "Katra / Vaishno Devi",
+    "slug": "katra-vaishno-devi",
+    "shortDescription": "Sacred Trikuta foothills and Mata Vaishno Devi Bhawan.",
+    "description": "The spiritual base town in Reasi district for the holy Mata Vaishno Devi yatra, offering comfortable stays, RFID registration support, and Sanjichhat helicopter options.",
+    "heroImageUrl": "/images/destinations/katra.jpg",
+    "bestSeason": "Year-round (Peak: Mar–Jun & Sep–Nov)",
+    "highlights": [
+      "Mata Vaishno Devi Cave Shrine",
+      "Sanjichhat Helicopter Option",
+      "Ardh Kwari & Bhairon Nath",
+      "Banganga & Katra Market"
+    ]
+  },
+  {
+    "id": "patnitop",
+    "regionId": "jammu-region",
+    "name": "Patnitop",
+    "slug": "patnitop",
+    "shortDescription": "Deodar pine plateau and Skyview Chenab Ropeway.",
+    "description": "A relaxing hill resort at 2,024 metres in the Shivalik range famous for pine trails, Nag Mandir at Mantalai, Sanasar meadow, and the Skyview Gondola.",
+    "heroImageUrl": "/images/destinations/patnitop.jpg",
+    "bestSeason": "Year-round (Snow Jan–Feb)",
+    "highlights": [
+      "Skyview Patnitop Ropeway",
+      "Sanasar Meadow",
+      "600-Yr-Old Nag Mandir",
+      "Nathatop Sunset Point"
+    ]
+  },
+  {
+    "id": "bhaderwah",
+    "regionId": "jammu-region",
+    "name": "Bhaderwah",
+    "slug": "bhaderwah",
+    "shortDescription": "Chhota Kashmir of Jammu with high mountain passes.",
+    "description": "Nestled in the Chenab valley, Bhaderwah is celebrated for Jai Valley, Padri Pass, lavender fields, and tranquil mountain hospitality.",
+    "heroImageUrl": "/images/destinations/bhaderwah.jpg",
+    "bestSeason": "April to October",
+    "highlights": [
+      "Jai Valley Meadow",
+      "Padri Pass",
+      "Seoj Dhar",
+      "Lavender Farms"
+    ]
+  },
+  {
+    "id": "shiv-khori",
+    "regionId": "jammu-region",
+    "name": "Shiv Khori",
+    "slug": "shiv-khori",
+    "shortDescription": "Sacred natural cave shrine of Lord Shiva near Ransoo.",
+    "description": "Located in Reasi district, Shiv Khori features a dramatic natural limestone cave revered by pilgrims alongside Mata Vaishno Devi.",
+    "heroImageUrl": "/images/destinations/shiv-khori.jpg",
+    "bestSeason": "Year-round",
+    "highlights": [
+      "Natural Limestone Cave",
+      "Ransoo Base Trek",
+      "Combined Katra Pilgrimage",
+      "Scenic Shivalik Drive"
+    ]
+  }
+]

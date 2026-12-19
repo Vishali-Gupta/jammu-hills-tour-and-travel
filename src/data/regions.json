@@ -1,0 +1,16 @@
+[
+  {
+    "id": "kashmir-valley",
+    "name": "Kashmir Valley",
+    "slug": "kashmir-valley",
+    "description": "Dal Lake houseboats, Mughal gardens, alpine meadows of Gulmarg & Pahalgam, and offbeat pine valleys.",
+    "displayOrder": 1
+  },
+  {
+    "id": "jammu-region",
+    "name": "Jammu Region",
+    "slug": "jammu-region",
+    "description": "Sacred Mata Vaishno Devi and Shiv Khori shrines paired with Patnitop and Bhaderwah mountain retreats.",
+    "displayOrder": 2
+  }
+]
