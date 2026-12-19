@@ -1,0 +1,112 @@
+[
+  {
+    "id": "shree-shivay-residency-katra",
+    "name": "Hotel Shree Shivay Residency",
+    "slug": "shree-shivay-residency-katra",
+    "tagline": "Modern Yatra & Family Stay near Katra Chowk",
+    "destinationSlug": "katra-vaishno-devi",
+    "location": "Katra · Vaishno Devi",
+    "address": "Railway Road, Chowk, near Jij, Katra, Jammu and Kashmir 182301",
+    "category": "Pilgrimage & Family Hotel",
+    "description": "Our flagship partner stay in Katra, located on Railway Road near Katra Chowk for convenient Yatra registration, pony/auto access to Banganga, and restful post-darshan nights. Features warmly lit deluxe rooms, marble interiors, 24×7 reception support, and an in-house pure-veg dining hall.",
+    "highlights": [
+      "Steps from Katra Chowk & Railway Road",
+      "Deluxe AC rooms with warm cove lighting",
+      "In-house pure-vegetarian dining hall",
+      "24×7 reception & Yatra registration help",
+      "Spotless marble lobby & family-friendly corridors",
+      "Dedicated pickup & drop support for Banganga"
+    ],
+    "photos": [
+      {
+        "id": "exterior",
+        "label": "Exterior Facade",
+        "caption": "Illuminated front elevation of Hotel Shree Shivay Residency at Katra",
+        "imageUrl": "/images/hotels/shree-shivay-residency/exterior.webp"
+      },
+      {
+        "id": "room-deluxe-olive",
+        "label": "Deluxe Olive Suite",
+        "caption": "Cozy king-size bed with upholstered headboard and soft cove ceiling lighting",
+        "imageUrl": "/images/hotels/shree-shivay-residency/room-deluxe-olive.webp"
+      },
+      {
+        "id": "room-deluxe-wood",
+        "label": "Classic Heritage Room",
+        "caption": "Spacious wooden-accented bedroom with fresh white linen and rug",
+        "imageUrl": "/images/hotels/shree-shivay-residency/room-deluxe-wood.webp"
+      },
+      {
+        "id": "reception",
+        "label": "Reception & Lounge",
+        "caption": "Welcoming marble reception desk and lounge seating with 24×7 guest assistance",
+        "imageUrl": "/images/hotels/shree-shivay-residency/reception.webp"
+      },
+      {
+        "id": "dining-hall",
+        "label": "Pure-Veg Dining Hall",
+        "caption": "Clean, bright in-house family dining area serving fresh vegetarian meals",
+        "imageUrl": "/images/hotels/shree-shivay-residency/dining-hall.webp"
+      },
+      {
+        "id": "corridor",
+        "label": "Hotel Corridor",
+        "caption": "Well-lit, polished marble guest floor corridors",
+        "imageUrl": "/images/hotels/shree-shivay-residency/corridor.webp"
+      }
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "kashmir-valley-pinewood-stay",
+    "name": "Kashmir Valley Pinewood Retreat",
+    "slug": "kashmir-valley-pinewood-stay",
+    "tagline": "Traditional Khatamband Woodwork & Snow-View Suites",
+    "destinationSlug": "pahalgam",
+    "location": "Kashmir Valley · Pahalgam & Gulmarg",
+    "address": "Kashmir Valley Partner Property (Snow-View & Pinewood Suites)",
+    "category": "Pinewood Chalet & Family Stay",
+    "description": "Warm pine-panelled mountain accommodation in the Kashmir Valley featuring authentic Kashmiri Khatamband ceilings, panoramic snow-view attic windows, and spacious triple-bed family suites built for cold winter and pleasant summer stays.",
+    "highlights": [
+      "Handcrafted Kashmiri Khatamband ceilings",
+      "Panoramic snow & mountain-view windows",
+      "Spacious double + single family suites",
+      "Warm pine-insulated walls & flooring",
+      "Cozy window lounge seating & TV",
+      "Ideal for Pahalgam, Gulmarg & family trips"
+    ],
+    "photos": [
+      {
+        "id": "attic-mountain-room",
+        "label": "Mountain Attic Suite",
+        "caption": "Slanted panoramic glass windows overlooking snow-covered hills and pine trees",
+        "imageUrl": "/images/hotels/kashmir-pinewood/attic-mountain-room.webp"
+      },
+      {
+        "id": "family-suite",
+        "label": "Kashmiri Family Suite",
+        "caption": "Spacious double + single bedding with padded headboards and Khatamband ceiling",
+        "imageUrl": "/images/hotels/kashmir-pinewood/family-suite.webp"
+      },
+      {
+        "id": "snow-view-lounge",
+        "label": "Snow-View Sitting Area",
+        "caption": "Twin window armchairs facing snowy Kashmir landscapes and pine woods",
+        "imageUrl": "/images/hotels/kashmir-pinewood/snow-view-lounge.webp"
+      },
+      {
+        "id": "wood-suite",
+        "label": "Pine-Panelled Bedroom",
+        "caption": "Warm wooden flooring, geometric Khatamband inlay panels, and attached bath access",
+        "imageUrl": "/images/hotels/kashmir-pinewood/wood-suite.webp"
+      },
+      {
+        "id": "khatamband-seating",
+        "label": "Khatamband Wood Lounge",
+        "caption": "Traditional geometric walnut-finish wall panels beside sunlit window seating",
+        "imageUrl": "/images/hotels/kashmir-pinewood/khatamband-seating.webp"
+      }
+    ],
+    "isFeatured": true
+  }
+]

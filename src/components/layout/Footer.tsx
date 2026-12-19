@@ -52,6 +52,7 @@ export function Footer() {
               Plan &amp; Support
             </div>
             <ul className="space-y-2 text-xs text-white/80">
+              <li><Link href="/hotels" className="hover:text-white">Partner Hotels &amp; Stays</Link></li>
               <li><Link href="/plan-your-trip" className="hover:text-white">Build Custom Package</Link></li>
               <li><Link href="/about" className="hover:text-white">About &amp; Local Team</Link></li>
               <li><Link href="/contact" className="hover:text-white">Contact &amp; FAQs</Link></li>

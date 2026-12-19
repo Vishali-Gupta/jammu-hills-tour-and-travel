@@ -9,6 +9,7 @@ import { siteConfig } from '../../lib/siteConfig';
 const NAV_LINKS = [
   { href: '/destinations', label: 'Destinations' },
   { href: '/packages', label: 'Packages' },
+  { href: '/hotels', label: 'Hotels' },
   { href: '/plan-your-trip', label: 'Custom Trip' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },

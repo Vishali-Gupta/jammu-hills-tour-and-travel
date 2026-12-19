@@ -2,11 +2,15 @@ import regionsData from '../data/regions.json';
 import destinationsData from '../data/destinations.json';
 import packagesData from '../data/packages.json';
 import faqsData from '../data/faqs.json';
+import staysData from '../data/stays.json';
+import hotelsData from '../data/hotels.json';
 import type {
   Destination,
   FaqItem,
+  Hotel,
   PackageCategory,
   Region,
+  StayPhoto,
   TravelPackage,
 } from '../types/travel';
 
@@ -49,6 +53,16 @@ export function getDestinationBySlug(slug: string): DestinationWithRegion | null
 
 export function getFaqs(): FaqItem[] {
   return faqsData as FaqItem[];
+}
+
+export function getStays(destinationSlug?: string): StayPhoto[] {
+  const stays = staysData as StayPhoto[];
+  if (!destinationSlug) return stays;
+  return stays.filter((s) => s.destinationSlugs.includes(destinationSlug));
+}
+
+export function getHotels(): Hotel[] {
+  return hotelsData as Hotel[];
 }
 
 function enrichPackage(pkg: TravelPackage): PackageWithMeta {

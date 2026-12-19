@@ -4,10 +4,12 @@ import { ArrowRight, Compass, ShieldCheck, Sparkles, Users } from 'lucide-react'
 import { TripSearchForm } from '../components/home/TripSearchForm';
 import { RegionSection } from '../components/destination/RegionSection';
 import { PackageCard } from '../components/package/PackageCard';
+import { HotelShowcase } from '../components/hotel/HotelShowcase';
 import {
   getDestinations,
   getFaqs,
   getFeaturedPackages,
+  getHotels,
   getRegions,
 } from '../lib/catalog';
 import { siteConfig } from '../lib/siteConfig';
@@ -22,6 +24,7 @@ export default function HomePage() {
   const regions = getRegions();
   const destinations = getDestinations();
   const featuredPackages = getFeaturedPackages();
+  const featuredHotels = getHotels().filter((h) => h.isFeatured);
   const faqs = getFaqs();
 
   const jsonLd = [
@@ -36,7 +39,9 @@ export default function HomePage() {
       address: {
         '@type': 'PostalAddress',
         streetAddress: siteConfig.offices,
+        addressLocality: 'Katra',
         addressRegion: 'Jammu and Kashmir',
+        postalCode: '182301',
         addressCountry: 'IN',
       },
     },
@@ -59,7 +64,7 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="space-y-16 sm:space-y-20">
+    <div className="space-y-12 sm:space-y-14">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
@@ -70,7 +75,7 @@ export default function HomePage() {
         <div className="max-w-7xl mx-auto">
           <div className="relative rounded-3xl overflow-hidden min-h-[500px] sm:min-h-[560px] flex items-center shadow-card">
             <img
-              src="/images/destinations/hero.jpg"
+              src="/images/destinations/hero.webp"
               alt="Dal Lake Shikaras and Himalayan mountains in Jammu & Kashmir"
               fetchPriority="high"
               decoding="async"
@@ -109,21 +114,20 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* INTRO */}
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 text-center">
-        <span className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-sand-dark)] font-semibold">
-          The Beauty of the North
-        </span>
-        <h2 className="font-serif-display text-3xl sm:text-5xl font-bold text-[var(--color-forest)] mt-3">
-          Two regions. Endless stories.
-        </h2>
-        <p className="text-sm sm:text-base text-[var(--color-muted)] mt-4 leading-relaxed">
-          From Dal Lake houseboats and Gulmarg snow slopes in the Kashmir Valley to the sacred Trikuta shrines and pine hills of Jammu, every journey is handled end-to-end by our local teams.
-        </p>
-      </div>
-
       {/* REGIONS & DESTINATIONS */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-14">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 space-y-10">
+        <div className="max-w-2xl mx-auto text-center">
+          <span className="text-[11px] uppercase tracking-[0.25em] text-[var(--color-sand-dark)] font-semibold">
+            The Beauty of the North
+          </span>
+          <h2 className="font-serif-display text-2xl sm:text-3xl font-bold text-[var(--color-forest)] mt-1.5">
+            Two regions. Endless stories.
+          </h2>
+          <p className="text-xs sm:text-sm text-[var(--color-muted)] mt-2 leading-relaxed">
+            Kashmir Valley houseboats &amp; snow slopes to Jammu&apos;s sacred shrines &amp; pine hills—handled end-to-end by our local teams.
+          </p>
+        </div>
+
         {regions.map((reg) => (
           <RegionSection
             key={reg.id}
@@ -179,6 +183,33 @@ export default function HomePage() {
           ))}
         </div>
       </div>
+
+      {/* PARTNER HOTELS & STAYS */}
+      {featuredHotels.length > 0 && (
+        <section className="max-w-7xl mx-auto px-4 sm:px-6 space-y-7">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+            <div>
+              <span className="text-[11px] uppercase tracking-[0.22em] text-[var(--color-sand-dark)] font-semibold">
+                Verified Accommodations
+              </span>
+              <h2 className="font-serif-display text-3xl sm:text-4xl font-bold text-[var(--color-forest)] mt-1">
+                Partner Hotels &amp; Stays
+              </h2>
+            </div>
+            <Link
+              href="/hotels"
+              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[var(--color-forest)] hover:underline"
+            >
+              <span>View all hotels &amp; stays</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </Link>
+          </div>
+
+          {featuredHotels.map((hotel) => (
+            <HotelShowcase key={hotel.id} hotel={hotel} />
+          ))}
+        </section>
+      )}
 
       {/* TRUST SECTION */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6">

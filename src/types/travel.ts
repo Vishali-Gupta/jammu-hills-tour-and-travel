@@ -66,3 +66,35 @@ export interface FaqItem {
   question: string;
   answer: string;
 }
+
+export interface StayPhoto {
+  id: string;
+  title: string;
+  location: string;
+  caption: string;
+  imageUrl: string;
+  destinationSlugs: string[];
+  regionSlug: string;
+}
+
+export interface HotelPhoto {
+  id: string;
+  label: string;
+  caption: string;
+  imageUrl: string;
+}
+
+export interface Hotel {
+  id: string;
+  name: string;
+  slug: string;
+  tagline: string;
+  destinationSlug: string;
+  location: string;
+  address: string;
+  category: string;
+  description: string;
+  highlights: string[];
+  photos: HotelPhoto[];
+  isFeatured: boolean;
+}

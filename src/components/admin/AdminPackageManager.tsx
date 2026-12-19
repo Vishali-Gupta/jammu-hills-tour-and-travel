@@ -8,16 +8,16 @@ import { toSlug } from '../../utils/slug';
 import type { Destination, PackageCategory, PackageStatus, TravelPackage } from '../../types/travel';
 
 const COVER_OPTIONS = [
-  { label: 'Srinagar (Dal Lake)', url: '/images/destinations/srinagar.jpg' },
-  { label: 'Gulmarg (Snow & Gondola)', url: '/images/destinations/gulmarg.jpg' },
-  { label: 'Pahalgam (Betaab Valley)', url: '/images/destinations/pahalgam.jpg' },
-  { label: 'Sonamarg (Thajiwas Glacier)', url: '/images/destinations/sonamarg.jpg' },
-  { label: 'Doodhpathri', url: '/images/destinations/doodhpathri.jpg' },
-  { label: 'Yusmarg', url: '/images/destinations/yusmarg.jpg' },
-  { label: 'Katra / Vaishno Devi', url: '/images/destinations/katra.jpg' },
-  { label: 'Patnitop', url: '/images/destinations/patnitop.jpg' },
-  { label: 'Bhaderwah', url: '/images/destinations/bhaderwah.jpg' },
-  { label: 'Shiv Khori', url: '/images/destinations/shiv-khori.jpg' },
+  { label: 'Srinagar (Dal Lake)', url: '/images/destinations/srinagar.webp' },
+  { label: 'Gulmarg (Snow & Gondola)', url: '/images/destinations/gulmarg.webp' },
+  { label: 'Pahalgam (Betaab Valley)', url: '/images/destinations/pahalgam.webp' },
+  { label: 'Sonamarg (Thajiwas Glacier)', url: '/images/destinations/sonamarg.webp' },
+  { label: 'Doodhpathri', url: '/images/destinations/doodhpathri.webp' },
+  { label: 'Yusmarg', url: '/images/destinations/yusmarg.webp' },
+  { label: 'Katra / Vaishno Devi', url: '/images/destinations/katra.webp' },
+  { label: 'Patnitop', url: '/images/destinations/patnitop.webp' },
+  { label: 'Bhaderwah', url: '/images/destinations/bhaderwah.webp' },
+  { label: 'Shiv Khori', url: '/images/destinations/shiv-khori.webp' },
 ];
 
 function createEmptyPackage(): TravelPackage {
@@ -35,8 +35,8 @@ function createEmptyPackage(): TravelPackage {
     maxGroupSize: 12,
     startLocation: 'Srinagar Airport (SXR)',
     bestSeason: 'Year-round',
-    coverImageUrl: '/images/destinations/srinagar.jpg',
-    galleryImages: ['/images/destinations/srinagar.jpg'],
+    coverImageUrl: '/images/destinations/srinagar.webp',
+    galleryImages: ['/images/destinations/srinagar.webp'],
     destinationIds: ['srinagar', 'gulmarg'],
     inclusions: ['Accommodation with breakfast & dinner', 'Private AC cab transfers'],
     exclusions: ['Flights / Trains', '5% GST'],

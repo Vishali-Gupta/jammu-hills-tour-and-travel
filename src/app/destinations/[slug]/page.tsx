@@ -10,6 +10,7 @@ import {
   getDestinationBySlug,
   getDestinations,
   getPublishedPackages,
+  getStays,
 } from '../../../lib/catalog';
 
 export function generateStaticParams() {
@@ -53,6 +54,9 @@ export default async function DestinationDetailPage({
   }
 
   const relatedPackages = getPublishedPackages({ destination: destination.id });
+  const destinationStays = getStays(destination.slug).filter(
+    (s) => s.imageUrl !== destination.heroImageUrl
+  );
   const preferredRegion = destination.region?.slug === 'jammu-region' ? 'jammu' : 'kashmir';
 
   const jsonLd = {
@@ -135,6 +139,46 @@ export default async function DestinationDetailPage({
                     </li>
                   ))}
                 </ul>
+              </div>
+            )}
+
+            {destinationStays.length > 0 && (
+              <div className="bg-white rounded-2xl border border-[var(--color-border)] p-6 shadow-card space-y-4">
+                <div>
+                  <h2 className="font-serif-display text-2xl font-bold text-[var(--color-forest)]">
+                    Partner Hotel &amp; Stays in {destination.name}
+                  </h2>
+                  <p className="text-xs text-[var(--color-muted)] mt-1">
+                    Verified partner properties arranged as part of our {destination.name} stays.
+                  </p>
+                </div>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  {destinationStays.map((stay) => (
+                    <figure
+                      key={stay.id}
+                      className="rounded-xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-ivory)]"
+                    >
+                      <img
+                        src={stay.imageUrl}
+                        alt={stay.title}
+                        loading="lazy"
+                        decoding="async"
+                        className="w-full h-52 object-cover"
+                      />
+                      <figcaption className="p-3.5">
+                        <div className="text-sm font-semibold text-[var(--color-forest)]">
+                          {stay.title}
+                        </div>
+                        <div className="text-[11px] text-[var(--color-sand-dark)] font-medium mt-0.5">
+                          {stay.location}
+                        </div>
+                        <p className="text-xs text-[var(--color-muted)] mt-1 leading-relaxed">
+                          {stay.caption}
+                        </p>
+                      </figcaption>
+                    </figure>
+                  ))}
+                </div>
               </div>
             )}
           </div>

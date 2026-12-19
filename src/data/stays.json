@@ -1,0 +1,65 @@
+[
+  {
+    "id": "katra-shivay-exterior",
+    "title": "Hotel Shree Shivay Residency — Katra",
+    "location": "Railway Road, Chowk, near Jij, Katra 182301",
+    "caption": "Warmly illuminated facade near Katra Chowk with easy access to Banganga & Yatra counters.",
+    "imageUrl": "/images/hotels/shree-shivay-residency/exterior.webp",
+    "destinationSlugs": ["katra-vaishno-devi"],
+    "regionSlug": "jammu-region"
+  },
+  {
+    "id": "katra-shivay-room-olive",
+    "title": "Deluxe Rooms — Shree Shivay Residency",
+    "location": "Katra · Vaishno Devi",
+    "caption": "Restful deluxe rooms with crisp linen, cove lighting, and upholstered headboards.",
+    "imageUrl": "/images/hotels/shree-shivay-residency/room-deluxe-olive.webp",
+    "destinationSlugs": ["katra-vaishno-devi"],
+    "regionSlug": "jammu-region"
+  },
+  {
+    "id": "katra-shivay-reception",
+    "title": "24×7 Marble Reception & Lounge",
+    "location": "Katra · Vaishno Devi",
+    "caption": "Welcoming marble reception and lounge area close to our Katra operations desk.",
+    "imageUrl": "/images/hotels/shree-shivay-residency/reception.webp",
+    "destinationSlugs": ["katra-vaishno-devi"],
+    "regionSlug": "jammu-region"
+  },
+  {
+    "id": "katra-shivay-dining",
+    "title": "In-House Pure-Veg Dining Hall",
+    "location": "Katra · Vaishno Devi",
+    "caption": "Spacious marble dining space serving fresh vegetarian breakfast and dinner.",
+    "imageUrl": "/images/hotels/shree-shivay-residency/dining-hall.webp",
+    "destinationSlugs": ["katra-vaishno-devi"],
+    "regionSlug": "jammu-region"
+  },
+  {
+    "id": "kashmir-attic-mountain-room",
+    "title": "Snow-View Pinewood Attic Suite",
+    "location": "Kashmir Valley · Pahalgam & Gulmarg",
+    "caption": "Panoramic slanted windows overlooking snow-dusted Kashmir hills with warm pine interiors.",
+    "imageUrl": "/images/hotels/kashmir-pinewood/attic-mountain-room.webp",
+    "destinationSlugs": ["pahalgam", "gulmarg", "sonamarg"],
+    "regionSlug": "kashmir-valley"
+  },
+  {
+    "id": "kashmir-family-suite",
+    "title": "Khatamband Family Suite",
+    "location": "Kashmir Valley Partner Stay",
+    "caption": "Spacious double and single bed family suite with traditional Kashmiri wooden ceiling.",
+    "imageUrl": "/images/hotels/kashmir-pinewood/family-suite.webp",
+    "destinationSlugs": ["pahalgam", "gulmarg", "srinagar"],
+    "regionSlug": "kashmir-valley"
+  },
+  {
+    "id": "kashmir-snow-view-lounge",
+    "title": "Window Lounge Overlooking Snow",
+    "location": "Kashmir Valley Partner Stay",
+    "caption": "Cozy armchair seating facing winter snow slopes and mountain scenery.",
+    "imageUrl": "/images/hotels/kashmir-pinewood/snow-view-lounge.webp",
+    "destinationSlugs": ["pahalgam", "gulmarg", "sonamarg"],
+    "regionSlug": "kashmir-valley"
+  }
+]

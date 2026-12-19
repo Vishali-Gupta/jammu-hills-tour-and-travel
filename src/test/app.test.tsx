@@ -3,9 +3,11 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import {
   getDestinationBySlug,
   getDestinations,
+  getHotels,
   getPackageBySlug,
   getPublishedPackages,
   getRegions,
+  getStays,
 } from '../lib/catalog';
 import { formatINR } from '../utils/formatCurrency';
 import { toSlug } from '../utils/slug';
@@ -16,6 +18,7 @@ import {
 } from '../utils/whatsapp';
 import { PackageCard } from '../components/package/PackageCard';
 import { EnquiryForm } from '../components/enquiry/EnquiryForm';
+import { HotelShowcase } from '../components/hotel/HotelShowcase';
 
 describe('JSON Catalog & Utilities', () => {
   it('loads J&K regions, 10 destinations, and published packages from JSON', () => {
@@ -24,6 +27,11 @@ describe('JSON Catalog & Utilities', () => {
     expect(getDestinationBySlug('srinagar')?.name).toBe('Srinagar');
     expect(getPublishedPackages({ region: 'jammu-region' }).length).toBeGreaterThanOrEqual(2);
     expect(getPackageBySlug('kashmir-valley-explorer')?.itinerary).toHaveLength(6);
+    expect(getHotels()).toHaveLength(2);
+    expect(getHotels()[0]?.photos).toHaveLength(6);
+    expect(getHotels()[1]?.photos).toHaveLength(5);
+    expect(getStays('katra-vaishno-devi').length).toBeGreaterThanOrEqual(4);
+    expect(getStays('pahalgam').length).toBeGreaterThanOrEqual(3);
   });
 
   it('formats INR amounts and generates URL slugs cleanly', () => {
@@ -107,7 +115,7 @@ describe('PackageCard & EnquiryForm Components', () => {
         durationDays={6}
         durationNights={5}
         startingPriceInr={18999}
-        coverImageUrl="/images/destinations/srinagar.jpg"
+        coverImageUrl="/images/destinations/srinagar.webp"
         category="family"
         isFeatured
       />
@@ -142,5 +150,17 @@ describe('PackageCard & EnquiryForm Components', () => {
       'noopener,noreferrer'
     );
     openSpy.mockRestore();
+  });
+
+  it('renders HotelShowcase and switches gallery photos cleanly', () => {
+    const hotel = getHotels()[0];
+    render(<HotelShowcase hotel={hotel} />);
+
+    expect(screen.getByText(hotel.name)).toBeInTheDocument();
+    expect(screen.getByText(hotel.address)).toBeInTheDocument();
+
+    const secondPhoto = hotel.photos[1];
+    fireEvent.click(screen.getByRole('button', { name: `View ${secondPhoto.label}` }));
+    expect(screen.getByText(secondPhoto.caption)).toBeInTheDocument();
   });
 });

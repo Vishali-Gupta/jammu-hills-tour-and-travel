@@ -60,6 +60,10 @@ export default async function PackageDetailPage({
     .map((id) => allDestinations.find((d) => d.id === id))
     .filter((d): d is NonNullable<typeof d> => Boolean(d));
 
+  const uniqueGalleryImages = Array.from(new Set(pkg.galleryImages)).filter(
+    (imgUrl) => imgUrl !== pkg.coverImageUrl
+  );
+
   const preferredRegion =
     pkg.regionSlugs.includes('jammu-region') && !pkg.regionSlugs.includes('kashmir-valley')
       ? 'jammu'
@@ -193,13 +197,13 @@ export default async function PackageDetailPage({
               )}
             </div>
 
-            {pkg.galleryImages.length > 1 && (
+            {uniqueGalleryImages.length > 0 && (
               <div className="space-y-3">
                 <h2 className="font-serif-display text-2xl font-bold text-[var(--color-forest)]">
-                  Journey Gallery
+                  Journey &amp; Stay Gallery
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
-                  {pkg.galleryImages.map((imgUrl, idx) => (
+                  {uniqueGalleryImages.map((imgUrl, idx) => (
                     <div
                       key={`${imgUrl}-${idx}`}
                       className="h-44 rounded-2xl overflow-hidden border border-[var(--color-border)] bg-[var(--color-forest)]"
@@ -208,6 +212,7 @@ export default async function PackageDetailPage({
                         src={imgUrl}
                         alt={`${pkg.title} photo ${idx + 1}`}
                         loading="lazy"
+                        decoding="async"
                         className="w-full h-full object-cover"
                       />
                     </div>

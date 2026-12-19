@@ -47,7 +47,11 @@ export default function ContactPage() {
               <MapPin className="w-4 h-4 text-[var(--color-forest)] mt-1" />
               <div>
                 <div className="font-semibold">Regional Desks</div>
-                <div className="text-xs text-[var(--color-muted)]">{siteConfig.offices}, J&amp;K</div>
+                <ul className="text-xs text-[var(--color-muted)] space-y-1 mt-0.5">
+                  {siteConfig.desks.map((desk) => (
+                    <li key={desk}>{desk}</li>
+                  ))}
+                </ul>
               </div>
             </div>
           </div>

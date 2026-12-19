@@ -13,11 +13,10 @@
     "maxGroupSize": 12,
     "startLocation": "Srinagar Airport (SXR)",
     "bestSeason": "March to November & Winter Snow",
-    "coverImageUrl": "/images/destinations/srinagar.jpg",
+    "coverImageUrl": "/images/destinations/srinagar.webp",
     "galleryImages": [
-      "/images/destinations/srinagar.jpg",
-      "/images/destinations/gulmarg.jpg",
-      "/images/destinations/pahalgam.jpg"
+      "/images/destinations/gulmarg.webp",
+      "/images/destinations/pahalgam.webp"
     ],
     "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
     "inclusions": [
@@ -95,10 +94,10 @@
     "maxGroupSize": 15,
     "startLocation": "Jammu (JAT) / Katra",
     "bestSeason": "Year-round",
-    "coverImageUrl": "/images/destinations/katra.jpg",
+    "coverImageUrl": "/images/destinations/patnitop.webp",
     "galleryImages": [
-      "/images/destinations/katra.jpg",
-      "/images/destinations/patnitop.jpg"
+      "/images/destinations/katra.webp",
+      "/images/stays/katra-hotel-reception.webp"
     ],
     "destinationIds": ["katra-vaishno-devi", "patnitop"],
     "inclusions": [
@@ -175,11 +174,10 @@
     "maxGroupSize": 2,
     "startLocation": "Srinagar Airport (SXR)",
     "bestSeason": "Year-round",
-    "coverImageUrl": "/images/destinations/pahalgam.jpg",
+    "coverImageUrl": "/images/destinations/pahalgam.webp",
     "galleryImages": [
-      "/images/destinations/pahalgam.jpg",
-      "/images/destinations/srinagar.jpg",
-      "/images/destinations/gulmarg.jpg"
+      "/images/destinations/srinagar.webp",
+      "/images/destinations/gulmarg.webp"
     ],
     "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
     "inclusions": [
@@ -212,11 +210,11 @@
     "maxGroupSize": 12,
     "startLocation": "Jammu (JAT) · Drop Srinagar (SXR)",
     "bestSeason": "March to November",
-    "coverImageUrl": "/images/destinations/sonamarg.jpg",
+    "coverImageUrl": "/images/destinations/sonamarg.webp",
     "galleryImages": [
-      "/images/destinations/sonamarg.jpg",
-      "/images/destinations/katra.jpg",
-      "/images/destinations/srinagar.jpg"
+      "/images/destinations/katra.webp",
+      "/images/stays/katra-hotel-reception.webp",
+      "/images/destinations/srinagar.webp"
     ],
     "destinationIds": ["katra-vaishno-devi", "patnitop", "pahalgam", "gulmarg", "srinagar"],
     "inclusions": [
@@ -250,8 +248,11 @@
     "maxGroupSize": 8,
     "startLocation": "Jammu / Katra",
     "bestSeason": "Year-round",
-    "coverImageUrl": "/images/destinations/katra.jpg",
-    "galleryImages": ["/images/destinations/katra.jpg", "/images/destinations/shiv-khori.jpg"],
+    "coverImageUrl": "/images/destinations/katra.webp",
+    "galleryImages": [
+      "/images/destinations/shiv-khori.webp",
+      "/images/stays/katra-hotel-reception.webp"
+    ],
     "destinationIds": ["katra-vaishno-devi", "shiv-khori"],
     "inclusions": [
       "2 nights hotel stay in Katra near helipad shuttle point",
@@ -282,8 +283,8 @@
     "maxGroupSize": 10,
     "startLocation": "Srinagar Airport (SXR)",
     "bestSeason": "December to March",
-    "coverImageUrl": "/images/destinations/gulmarg.jpg",
-    "galleryImages": ["/images/destinations/gulmarg.jpg", "/images/destinations/srinagar.jpg"],
+    "coverImageUrl": "/images/destinations/gulmarg.webp",
+    "galleryImages": ["/images/destinations/srinagar.webp"],
     "destinationIds": ["gulmarg", "srinagar"],
     "inclusions": [
       "4 nights heated stays (2N Gulmarg resort + 1N Srinagar + 1N Heated Houseboat)",
@@ -314,8 +315,11 @@
     "maxGroupSize": 6,
     "startLocation": "Srinagar Airport (SXR)",
     "bestSeason": "Year-round",
-    "coverImageUrl": "/images/destinations/srinagar.jpg",
-    "galleryImages": ["/images/destinations/srinagar.jpg", "/images/destinations/pahalgam.jpg"],
+    "coverImageUrl": "/images/destinations/hero.webp",
+    "galleryImages": [
+      "/images/destinations/pahalgam.webp",
+      "/images/destinations/gulmarg.webp"
+    ],
     "destinationIds": ["srinagar", "gulmarg", "pahalgam"],
     "inclusions": [
       "6 nights in 5-star heritage resorts and signature Nigeen Lake suite",
@@ -346,11 +350,10 @@
     "maxGroupSize": 12,
     "startLocation": "Srinagar Airport (SXR)",
     "bestSeason": "April to October",
-    "coverImageUrl": "/images/destinations/doodhpathri.jpg",
+    "coverImageUrl": "/images/destinations/doodhpathri.webp",
     "galleryImages": [
-      "/images/destinations/doodhpathri.jpg",
-      "/images/destinations/yusmarg.jpg",
-      "/images/destinations/sonamarg.jpg"
+      "/images/destinations/yusmarg.webp",
+      "/images/destinations/sonamarg.webp"
     ],
     "destinationIds": ["doodhpathri", "yusmarg", "sonamarg"],
     "inclusions": [

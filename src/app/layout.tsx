@@ -29,14 +29,14 @@ export const metadata: Metadata = {
     title: `${siteConfig.brandName} — Curated Jammu & Kashmir Journeys`,
     description:
       'Handcrafted Jammu & Kashmir tour packages, custom itineraries, and direct WhatsApp trip support.',
-    images: [{ url: '/images/destinations/hero.jpg', width: 1920, height: 1080 }],
+    images: [{ url: '/images/destinations/hero.webp', width: 1920, height: 1080 }],
   },
   twitter: {
     card: 'summary_large_image',
     title: `${siteConfig.brandName} — Curated Jammu & Kashmir Journeys`,
     description:
       'Handcrafted Jammu & Kashmir tour packages, custom itineraries, and direct WhatsApp trip support.',
-    images: ['/images/destinations/hero.jpg'],
+    images: ['/images/destinations/hero.webp'],
   },
   robots: {
     index: true,
