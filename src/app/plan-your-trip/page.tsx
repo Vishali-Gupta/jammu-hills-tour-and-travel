@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'Custom Jammu & Kashmir Trip Planner — Build Your Itinerary',
   description:
     'Pick your destinations (Srinagar, Gulmarg, Pahalgam, Sonamarg, Katra, Patnitop), nights, stay tier, and cab—get an instant estimate and send directly on WhatsApp.',
+  alternates: {
+    canonical: '/plan-your-trip',
+  },
 };
 
 export default function PlanYourTripPage() {

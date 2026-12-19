@@ -33,6 +33,9 @@ export async function generateMetadata({
   return {
     title: `${pkg.title} (${pkg.durationDays}D/${pkg.durationNights}N)`,
     description: `${pkg.summary} Starting from ${formatINR(pkg.startingPriceInr)} ${pkg.priceBasis}.`,
+    alternates: {
+      canonical: `/packages/${pkg.slug}`,
+    },
     openGraph: {
       title: `${pkg.title} — ${siteConfig.brandName}`,
       description: pkg.summary,
@@ -94,7 +97,13 @@ export default async function PackageDetailPage({
 
       <section>
         <div className="h-64 sm:h-80 relative overflow-hidden bg-[var(--color-forest)]">
-          <img src={pkg.coverImageUrl} alt={pkg.title} className="w-full h-full object-cover" />
+          <img
+            src={pkg.coverImageUrl}
+            alt={pkg.title}
+            fetchPriority="high"
+            decoding="async"
+            className="w-full h-full object-cover"
+          />
           <div className="absolute inset-0 bg-black/35" />
         </div>
 

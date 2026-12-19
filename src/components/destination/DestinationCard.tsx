@@ -11,6 +11,7 @@ export function DestinationCard({ destination }: { destination: DestinationWithR
         src={destination.heroImageUrl}
         alt={`${destination.name} — ${destination.shortDescription}`}
         loading="lazy"
+        decoding="async"
         className="w-full h-full object-cover transition duration-700 group-hover:scale-105"
       />
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-transparent" />

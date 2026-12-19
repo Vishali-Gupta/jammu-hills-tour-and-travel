@@ -30,6 +30,9 @@ export async function generateMetadata({
   return {
     title: `${destination.name} Travel Guide & Tour Packages`,
     description: `${destination.shortDescription} Best time: ${destination.bestSeason}. ${destination.description}`,
+    alternates: {
+      canonical: `/destinations/${destination.slug}`,
+    },
     openGraph: {
       title: `${destination.name} — Jammu & Kashmir Guide`,
       description: destination.shortDescription,
@@ -72,6 +75,8 @@ export default async function DestinationDetailPage({
         <img
           src={destination.heroImageUrl}
           alt={destination.name}
+          fetchPriority="high"
+          decoding="async"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/30 to-transparent" />

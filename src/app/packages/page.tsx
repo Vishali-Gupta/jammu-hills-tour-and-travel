@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'Jammu & Kashmir Tour Packages — Family, Honeymoon, Pilgrimage & Snow Trips',
   description:
     'Filter curated Jammu & Kashmir tour packages by region, trip type, duration, and budget. Compare itineraries side-by-side and send your quote request on WhatsApp.',
+  alternates: {
+    canonical: '/packages',
+  },
 };
 
 export default async function PackagesPage({

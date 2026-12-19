@@ -1,3 +1,4 @@
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { ArrowRight, Compass, ShieldCheck, Sparkles, Users } from 'lucide-react';
 import { TripSearchForm } from '../components/home/TripSearchForm';
@@ -9,6 +10,13 @@ import {
   getFeaturedPackages,
   getRegions,
 } from '../lib/catalog';
+import { siteConfig } from '../lib/siteConfig';
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: '/',
+  },
+};
 
 export default function HomePage() {
   const regions = getRegions();
@@ -16,8 +24,47 @@ export default function HomePage() {
   const featuredPackages = getFeaturedPackages();
   const faqs = getFaqs();
 
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TravelAgency',
+      name: siteConfig.brandName,
+      url: siteConfig.siteUrl,
+      telephone: siteConfig.phoneDisplay,
+      email: siteConfig.email,
+      areaServed: 'Jammu and Kashmir, India',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: siteConfig.offices,
+        addressRegion: 'Jammu and Kashmir',
+        addressCountry: 'IN',
+      },
+    },
+    ...(faqs.length > 0
+      ? [
+          {
+            '@context': 'https://schema.org',
+            '@type': 'FAQPage',
+            mainEntity: faqs.map((f) => ({
+              '@type': 'Question',
+              name: f.question,
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: f.answer,
+              },
+            })),
+          },
+        ]
+      : []),
+  ];
+
   return (
     <div className="space-y-16 sm:space-y-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+
       {/* HERO SECTION */}
       <section className="px-4 sm:px-6 pt-2">
         <div className="max-w-7xl mx-auto">
@@ -25,6 +72,8 @@ export default function HomePage() {
             <img
               src="/images/destinations/hero.jpg"
               alt="Dal Lake Shikaras and Himalayan mountains in Jammu & Kashmir"
+              fetchPriority="high"
+              decoding="async"
               className="absolute inset-0 w-full h-full object-cover"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#0B1E1A]/85 via-[#0B1E1A]/50 to-transparent" />

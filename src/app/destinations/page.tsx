@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Jammu & Kashmir Destinations — Srinagar, Gulmarg, Pahalgam & Vaishno Devi',
   description:
     'Explore top destinations across Kashmir Valley (Srinagar, Gulmarg, Pahalgam, Sonamarg, Doodhpathri, Yusmarg) and Jammu Region (Katra Vaishno Devi, Patnitop, Bhaderwah, Shiv Khori).',
+  alternates: {
+    canonical: '/destinations',
+  },
 };
 
 export default function DestinationsPage() {

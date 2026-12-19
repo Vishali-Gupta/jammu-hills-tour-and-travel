@@ -24,11 +24,23 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_IN',
+    url: '/',
     siteName: siteConfig.brandName,
     title: `${siteConfig.brandName} — Curated Jammu & Kashmir Journeys`,
     description:
       'Handcrafted Jammu & Kashmir tour packages, custom itineraries, and direct WhatsApp trip support.',
     images: [{ url: '/images/destinations/hero.jpg', width: 1920, height: 1080 }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: `${siteConfig.brandName} — Curated Jammu & Kashmir Journeys`,
+    description:
+      'Handcrafted Jammu & Kashmir tour packages, custom itineraries, and direct WhatsApp trip support.',
+    images: ['/images/destinations/hero.jpg'],
+  },
+  robots: {
+    index: true,
+    follow: true,
   },
   icons: {
     icon: '/favicon.svg',

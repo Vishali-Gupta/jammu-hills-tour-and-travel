@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   title: 'About Us — Local Jammu & Kashmir Travel Specialists',
   description:
     'Learn about Jammu Hills Tour and Travel — our Srinagar & Katra operations desks, verified Dal Lake houseboats, and transparent Kashmir & Vaishno Devi packages.',
+  alternates: {
+    canonical: '/about',
+  },
 };
 
 export default function AboutPage() {

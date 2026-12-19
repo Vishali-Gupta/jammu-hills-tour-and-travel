@@ -8,6 +8,9 @@ export const metadata: Metadata = {
   title: 'Contact Us — Jammu & Kashmir Trip Support',
   description:
     'Contact Jammu Hills Tour and Travel on WhatsApp (+91 70060 90130) or submit your trip enquiry for Srinagar, Gulmarg, Pahalgam, Katra, and Patnitop.',
+  alternates: {
+    canonical: '/contact',
+  },
 };
 
 export default function ContactPage() {
