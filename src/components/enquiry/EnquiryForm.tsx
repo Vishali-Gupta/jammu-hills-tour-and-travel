@@ -52,7 +52,7 @@ export function EnquiryForm({
       travel_end_date: '',
       adults: 2,
       children: 0,
-      budget_range: '15000_30000',
+      budget_range: 'under_15000',
       preferred_region: defaultRegion,
       message: defaultMessage,
       consent: true,

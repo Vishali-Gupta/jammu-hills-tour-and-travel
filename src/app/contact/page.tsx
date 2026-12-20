@@ -7,7 +7,7 @@ import { siteConfig } from '../../lib/siteConfig';
 export const metadata: Metadata = {
   title: 'Contact Us — Jammu & Kashmir Trip Support',
   description:
-    'Contact Jammu Hills Tour and Travel on WhatsApp (+91 70060 90130) or submit your trip enquiry for Srinagar, Gulmarg, Pahalgam, Katra, and Patnitop.',
+    'Contact Jammu Hills Tour and Travel on WhatsApp (+91 70060 90130) or call +91 95967 87130 / Jammuhillstour@gmail.com for Kashmir, Katra & Patnitop packages.',
   alternates: {
     canonical: '/contact',
   },
@@ -31,16 +31,28 @@ export default function ContactPage() {
               <Phone className="w-4 h-4 text-[var(--color-forest)] mt-1" />
               <div>
                 <div className="font-semibold">Phone &amp; WhatsApp</div>
-                <div className="text-xs text-[var(--color-muted)]">
-                  {siteConfig.phoneDisplay} (8 AM – 10 PM)
-                </div>
+                <ul className="text-xs text-[var(--color-muted)] space-y-1 mt-0.5">
+                  {siteConfig.phones.map((phone) => (
+                    <li key={phone.display}>
+                      <a href={phone.href} className="font-medium text-[var(--color-forest)] hover:underline">
+                        {phone.display}
+                      </a>{' '}
+                      <span>({phone.label})</span>
+                    </li>
+                  ))}
+                </ul>
               </div>
             </div>
             <div className="flex items-start gap-3">
               <Mail className="w-4 h-4 text-[var(--color-forest)] mt-1" />
               <div>
                 <div className="font-semibold">Email</div>
-                <div className="text-xs text-[var(--color-muted)]">{siteConfig.email}</div>
+                <a
+                  href={`mailto:${siteConfig.email}`}
+                  className="text-xs text-[var(--color-forest)] hover:underline"
+                >
+                  {siteConfig.email}
+                </a>
               </div>
             </div>
             <div className="flex items-start gap-3">

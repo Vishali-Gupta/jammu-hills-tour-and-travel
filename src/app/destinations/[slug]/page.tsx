@@ -12,6 +12,7 @@ import {
   getPublishedPackages,
   getStays,
 } from '../../../lib/catalog';
+import { siteConfig } from '../../../lib/siteConfig';
 
 export function generateStaticParams() {
   return getDestinations().map((d) => ({ slug: d.slug }));
@@ -59,14 +60,31 @@ export default async function DestinationDetailPage({
   );
   const preferredRegion = destination.region?.slug === 'jammu-region' ? 'jammu' : 'kashmir';
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristDestination',
-    name: destination.name,
-    description: destination.description,
-    image: destination.heroImageUrl,
-    touristType: ['Families', 'Honeymooners', 'Pilgrims', 'Nature Travellers'],
-  };
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TouristDestination',
+      name: destination.name,
+      url: `${siteConfig.siteUrl}/destinations/${destination.slug}`,
+      description: destination.description,
+      image: `${siteConfig.siteUrl}${destination.heroImageUrl}`,
+      touristType: ['Families', 'Honeymooners', 'Pilgrims', 'Nature Travellers'],
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: siteConfig.siteUrl },
+        { '@type': 'ListItem', position: 2, name: 'Destinations', item: `${siteConfig.siteUrl}/destinations` },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: destination.name,
+          item: `${siteConfig.siteUrl}/destinations/${destination.slug}`,
+        },
+      ],
+    },
+  ];
 
   return (
     <div className="space-y-12">

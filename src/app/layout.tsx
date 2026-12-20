@@ -15,10 +15,14 @@ export const metadata: Metadata = {
     'Discover curated Jammu & Kashmir tour packages across Srinagar, Gulmarg, Pahalgam, Sonamarg, Katra Vaishno Devi, and Patnitop. Customize your itinerary and enquire directly on WhatsApp.',
   keywords: [
     'Jammu Kashmir tour packages',
+    'travel packages Jammu',
+    'Jammu tour packages',
     'Kashmir family packages',
-    'Vaishno Devi Patnitop tour',
+    'Vaishno Devi Patnitop Shiv Khori tour',
+    'Katra Kashmir Amritsar tour package',
     'Srinagar Dal Lake houseboat',
     'Gulmarg honeymoon package',
+    'Hotel Shree Shivay Residency Katra',
     'Jammu Hills Tour and Travel',
   ],
   openGraph: {
@@ -43,7 +47,13 @@ export const metadata: Metadata = {
     follow: true,
   },
   icons: {
-    icon: '/favicon.svg',
+    icon: [
+      { url: '/icon-48x48.png', sizes: '48x48', type: 'image/png' },
+      { url: '/icon-192x192.png', sizes: '192x192', type: 'image/png' },
+      { url: '/favicon.svg', type: 'image/svg+xml' },
+    ],
+    shortcut: '/icon-48x48.png',
+    apple: [{ url: '/apple-touch-icon.png', sizes: '180x180', type: 'image/png' }],
   },
 };
 

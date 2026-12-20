@@ -33,9 +33,18 @@ export default function HomePage() {
       '@type': 'TravelAgency',
       name: siteConfig.brandName,
       url: siteConfig.siteUrl,
+      logo: `${siteConfig.siteUrl}/icon-192x192.png`,
       telephone: siteConfig.phoneDisplay,
+      priceRange: '₹6,000 - ₹14,999',
       email: siteConfig.email,
       areaServed: 'Jammu and Kashmir, India',
+      contactPoint: siteConfig.phones.map((p) => ({
+        '@type': 'ContactPoint',
+        telephone: p.display,
+        contactType: 'customer service',
+        areaServed: 'IN',
+        availableLanguage: ['English', 'Hindi'],
+      })),
       address: {
         '@type': 'PostalAddress',
         streetAddress: siteConfig.offices,

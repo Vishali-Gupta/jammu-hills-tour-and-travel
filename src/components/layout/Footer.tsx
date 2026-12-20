@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { BrandLogo } from '../common/BrandLogo';
 import { WhatsAppIcon } from '../common/WhatsAppIcon';
 import { siteConfig } from '../../lib/siteConfig';
 
@@ -12,10 +13,8 @@ export function Footer() {
       <div className="max-w-7xl mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 pb-10 border-b border-white/15">
           <div>
-            <div className="font-serif-display text-xl font-bold text-white">
-              JAMMU HILLS TOUR &amp; TRAVEL
-            </div>
-            <p className="text-xs text-white/75 mt-2.5 leading-relaxed">
+            <BrandLogo variant="dark" />
+            <p className="text-xs text-white/75 mt-3 leading-relaxed">
               Dedicated Jammu &amp; Kashmir travel planners with local ground coordinators in Srinagar, Katra, and Jammu.
             </p>
             <p className="text-xs text-[var(--color-sand)] mt-3">{siteConfig.offices}</p>

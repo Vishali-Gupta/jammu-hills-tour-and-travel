@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, Mountain, Phone, X } from 'lucide-react';
+import { Menu, Phone, X } from 'lucide-react';
+import { BrandLogo } from '../common/BrandLogo';
 import { siteConfig } from '../../lib/siteConfig';
 
 const NAV_LINKS = [
@@ -22,18 +23,8 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 px-4 sm:px-6 pt-3 pb-2">
       <div className="max-w-7xl mx-auto bg-white/95 backdrop-blur rounded-full border border-[var(--color-border)] shadow-nav px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
-        <Link href="/" className="flex items-center gap-2.5">
-          <span className="w-9 h-9 rounded-full bg-[var(--color-forest)] text-[var(--color-sand)] flex items-center justify-center shrink-0">
-            <Mountain className="w-4 h-4" />
-          </span>
-          <div>
-            <div className="font-serif-display text-sm sm:text-base font-bold tracking-wide text-[var(--color-forest)] leading-none">
-              JAMMU HILLS TOUR &amp; TRAVEL
-            </div>
-            <div className="text-[9px] tracking-[0.22em] uppercase text-[var(--color-sand-dark)] mt-0.5">
-              {siteConfig.shortTagline}
-            </div>
-          </div>
+        <Link href="/">
+          <BrandLogo variant="light" />
         </Link>
 
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">

@@ -113,7 +113,7 @@ export function PackagesExplorer({
             Jammu &amp; Kashmir Tour Packages
           </h1>
           <p className="text-sm text-[var(--color-muted)] mt-1">
-            Showing {filtered.length} curated itinerary{filtered.length === 1 ? '' : 'ies'} · Indicative twin-sharing rates
+            Showing {filtered.length} curated {filtered.length === 1 ? 'itinerary' : 'itineraries'} · Indicative twin-sharing rates
           </p>
         </div>
         <Link

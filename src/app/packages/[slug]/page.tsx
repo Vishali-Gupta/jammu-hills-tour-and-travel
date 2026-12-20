@@ -75,22 +75,34 @@ export default async function PackageDetailPage({
     `Hello ${siteConfig.brandName}, I would like a quote for "${pkg.title}" (${pkg.durationDays}D/${pkg.durationNights}N).`
   )}`;
 
-  const jsonLd = {
-    '@context': 'https://schema.org',
-    '@type': 'TouristTrip',
-    name: pkg.title,
-    description: pkg.description,
-    image: pkg.coverImageUrl,
-    touristType: pkg.category,
-    offers: pkg.startingPriceInr
-      ? {
-          '@type': 'Offer',
-          price: pkg.startingPriceInr,
-          priceCurrency: 'INR',
-          availability: 'https://schema.org/InStock',
-        }
-      : undefined,
-  };
+  const jsonLd = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'TouristTrip',
+      name: pkg.title,
+      url: `${siteConfig.siteUrl}/packages/${pkg.slug}`,
+      description: pkg.description,
+      image: `${siteConfig.siteUrl}${pkg.coverImageUrl}`,
+      touristType: pkg.category,
+      offers: pkg.startingPriceInr
+        ? {
+            '@type': 'Offer',
+            price: pkg.startingPriceInr,
+            priceCurrency: 'INR',
+            availability: 'https://schema.org/InStock',
+          }
+        : undefined,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: siteConfig.siteUrl },
+        { '@type': 'ListItem', position: 2, name: 'Tour Packages', item: `${siteConfig.siteUrl}/packages` },
+        { '@type': 'ListItem', position: 3, name: pkg.title, item: `${siteConfig.siteUrl}/packages/${pkg.slug}` },
+      ],
+    },
+  ];
 
   return (
     <div className="space-y-10">
